@@ -16,6 +16,14 @@ export const metadata: Metadata = {
   icons: {
     icon: "/icon.png",
   },
+  openGraph: {
+    title: "Jalaris Aesthetic Point — El Método Jalaris",
+    description:
+      "Remodelación corporal sin cirugía. Láser de precisión con aprobación FDA y evaluación médica personalizada.",
+    type: "website",
+    locale: "es_US",
+  },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({
